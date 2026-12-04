@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "did": "did:web:lnscorey.github.com:webring-dev",
-  "siteUrl": "https://lnsCorey.github.com/webring-dev",
+  "did": "did:web:lnscorey.github.io:webring-dev",
+  "siteUrl": "https://lnsCorey.github.io/webring-dev",
   "handle": "lnscorey.github.com",
   "displayName": "webring-dev",
   "tagline": "Principal Web Application Developer",
@@ -67,11 +67,11 @@
     }
   ],
   "atprotoHandle": "",
-  "updatedAt": "2026-12-04T17:44:55.752Z",
+  "updatedAt": "2026-12-04T17:58:12.984Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T17:44:55.752Z",
-    "verificationMethod": "did:web:lnscorey.github.com:webring-dev#key-1",
-    "signatureValue": "t_YfQw70EYRVPNBkAVp9HB6cWaMuklD20n_yMgECcjbI855Y6MF6Mm5Vtdaj6aeZSJYXY8S0mhOpy3I3el4MCA"
+    "created": "2026-12-04T17:58:12.984Z",
+    "verificationMethod": "did:web:lnscorey.github.io:webring-dev#key-1",
+    "signatureValue": "pPWZGed1REaS4I0xXL_j2Il1MojHO49pputzqqjHQDUQICithLF7ibOQQj9xsVKXEuNFwz8r-Uzsa7B82vKQBw"
   }
 }
