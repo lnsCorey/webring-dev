@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnsCorey.github.io/webring-dev",
   "did": "did:web:lnscorey.github.io:webring-dev",
-  "updatedAt": "2026-12-04T17:58:12.984Z",
+  "updatedAt": "2026-12-04T20:53:49.794Z",
   "endpoints": {
     "did": "/.well-known/did.json",
     "profile": "/api/profile.json",
@@ -13,7 +13,7 @@
   "stats": {
     "albumCount": 0,
     "photoCount": 0,
-    "itemCount": 0,
+    "itemCount": 2,
     "friendCount": 0,
     "webringCount": 0
   },
@@ -28,7 +28,7 @@
       "sha256": "9bd72c1c4d5488fce1a0fa9a47ef5ca5f195fc96b17f3ff142adbd13481500b6"
     },
     "items": {
-      "sha256": "e9ac4068b9dab27c2b8c669d120074b281fc331316b36f6308def419b8e65575"
+      "sha256": "b6ec189d87410d0bb89c9075fe17357af855c3f9bb8869d63e399161f2ffdb27"
     },
     "connections": {
       "sha256": "9b44042049eec5e935ac8e8077d4cfce2cdff54b4835e2290a405367598caf72"
@@ -36,8 +36,8 @@
   },
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T17:58:12.984Z",
+    "created": "2026-12-04T20:53:49.794Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-dev#key-1",
-    "signatureValue": "1tzRKF4w9YKH_6ihOzbRrXe8cK-617kSd_AdfNUvNSXqpqORM3o15kbuUgk2FoUOhBszDHR1Rh-YITPQ9dkjDw"
+    "signatureValue": "RqQyzSHszEYsLftj2S90JBLsyJnW_KYOQ-4zuhkTJ67WzHXQV5lJQ852y7f86wznpM1C4PLHQmx-GXyeCxwACw"
   }
 }
