@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.0.0",
+  "siteUrl": "https://lnsCorey.github.com/webring-dev",
+  "did": "did:web:lnscorey.github.com:webring-dev",
+  "updatedAt": "2026-12-04T17:41:31.070Z",
+  "friends": [],
+  "webrings": [],
+  "endorsements": [],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-04T17:41:31.070Z",
+    "verificationMethod": "did:web:lnscorey.github.com:webring-dev#key-1",
+    "signatureValue": "y4FBPir_rELTHGcYWuHpqcRp-mEjjsrsmQgnclxIvOEN_eLkB_7j2TN9arRbwb7N7lD8K2tR9_oKSxUKJZGyBg"
+  }
+}
