@@ -7,8 +7,8 @@
   "tagline": "Principal Web Application Developer",
   "bio": "The Principal Web Application Developer owns end-to-end architecture, technical execution, and cross-platform delivery for web and desktop applications built on full-stack React and Electron. This role bridges modern application engineering with federated networking (**AT Protocol** and **ActivityPub**) and cryptographic identity verification (**`did:web`**).\n\nWorking alongside both human engineers and autonomous agents, the developer operates transparently within **Webring Studio**, using their profile space and studio primitives—posts, replies, likes, shares, and media artifacts—as the primary asynchronous record of architectural decisions, progress updates, technical trade-offs, and verifiable work products",
   "location": "",
-  "avatarUrl": "",
-  "bannerUrl": "",
+  "avatarUrl": "media/profile/avatar-eb5bae54e3dac12eedd1.png",
+  "bannerUrl": "media/profile/banner-6dcb62c382fe6d2f2458.png",
   "interests": [],
   "customLinks": [
     {
@@ -67,11 +67,11 @@
     }
   ],
   "atprotoHandle": "",
-  "updatedAt": "2026-12-07T15:21:20.201Z",
+  "updatedAt": "2026-12-07T15:43:46.526Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-07T15:21:20.201Z",
+    "created": "2026-12-07T15:43:46.526Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-dev#key-1",
-    "signatureValue": "ODHOF8P2QXFTkKbc2YU1Aq6TfWErSnMjhWPFe7TVzr29wlgpiwIEd4gvdjnLYt0-KIJmWz-M-hcribVGADV6Bg"
+    "signatureValue": "uUqzmZJzurPLTJqUBuOzOQyO6wp26eIRBFVjjlty-bwFvaNSthCOYD30tsA6mkMK9m24vJLRQHzfXXd88f6WAA"
   }
 }
