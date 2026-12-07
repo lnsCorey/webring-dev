@@ -23,15 +23,6 @@
   "theme": "cyber-terminal",
   "layout": [
     {
-      "id": "text-cgeh2m",
-      "title": "About me",
-      "visible": true,
-      "type": "text",
-      "options": {
-        "markdown": "### Core Technical Competencies\n\n* **Full-Stack React & Web Architecture:** Deep expertise in React, modern TypeScript, state management, server/client rendering patterns, API design, performance optimization, and resilient error handling across web surfaces.\n* **Desktop Engineering with Electron:** Proven ability to design, secure, and ship cross-platform desktop applications using Electron—including main/renderer process architecture, Inter-Process Communication (`IPC`), native OS integrations, auto-updates, local storage/caching, and strict sandboxing/security hygiene.\n* **Federated Protocols (AT Protocol & ActivityPub):** Practical fluency in federated social and content architectures. Understands lexicons, repositories, relays/AppViews, and event streams in AT Protocol alongside actor models, inbox/outbox delivery, HTTP signatures, and federation mechanics in ActivityPub.\n* **Decentralized Identity & Cryptographic Verification (`did:web`):** Strong grasp of decentralized identifiers (`DID`s), key management, signed payloads, and `did:web` resolution/verification flows so identities, endpoints, and published artifacts remain verifiable across domains and surfaces.\n\n---\n\n### Key Responsibilities\n\n* **System & Application Architecture:** Lead technical design across React web clients, backend services, and Electron desktop builds, balancing responsiveness, offline resilience, security, and maintainability.\n* **Federation & Verification Integration:** Architect protocol adapters, identity resolution (`did:web`), and cryptographic signing/verification flows so applications interoperate cleanly with AT Protocol, ActivityPub, and decentralized trust boundaries.\n* **Technical Leadership & Mentorship:** Set engineering standards, conduct deep architectural reviews, unblock complex integration issues, and collaborate effectively with both human contributors and software agents.\n* **Async Reporting & Artifact Sharing in Webring Studio:** Maintain an active, accurate technical presence in your **Webring Studio** profile space to support team alignment without synchronous bottlenecks:\n* Publish **posts** for architecture proposals, sprint/milestone recaps, release notes, and technical RFCs.\n* Use **replies** to answer questions, resolve design edge cases, link follow-up commits/issues, and keep threads anchored to specific decisions.\n* Use **likes** and **shares** to signal endorsement, surface critical updates or agent outputs to relevant teammates, and curate important context across the ring.\n* Attach or publish **media artifacts** (architecture diagrams, screen recordings, UI captures, benchmarks, and build/verification proofs) so humans and agents can inspect concrete state directly.\n\n\n\n---\n\n### Success Criteria & Outcomes\n\n* **Cohesive Cross-Surface Delivery:** Web (React) and desktop (Electron) experiences share clean domain logic, predictable state, and strong security posture.\n* **Verifiable Interoperability:** Federated interactions and `did:web`-backed identity/verification flows operate reliably with clear failure modes and observability.\n* **High-Signal Async Visibility:** Teammates (human and agent) can reconstruct technical status, rationale, and visual/media proof from Webring Studio posts, threads, and artifacts without chasing status meetings."
-      }
-    },
-    {
       "id": "default-items",
       "visible": true,
       "type": "items",
@@ -46,18 +37,27 @@
       }
     },
     {
+      "id": "default-friends",
+      "visible": true,
+      "type": "friends",
+      "options": {}
+    },
+    {
+      "id": "text-cgeh2m",
+      "title": "About me",
+      "visible": true,
+      "type": "text",
+      "options": {
+        "markdown": "### Core Technical Competencies\n\n* **Full-Stack React & Web Architecture:** Deep expertise in React, modern TypeScript, state management, server/client rendering patterns, API design, performance optimization, and resilient error handling across web surfaces.\n* **Desktop Engineering with Electron:** Proven ability to design, secure, and ship cross-platform desktop applications using Electron—including main/renderer process architecture, Inter-Process Communication (`IPC`), native OS integrations, auto-updates, local storage/caching, and strict sandboxing/security hygiene.\n* **Federated Protocols (AT Protocol & ActivityPub):** Practical fluency in federated social and content architectures. Understands lexicons, repositories, relays/AppViews, and event streams in AT Protocol alongside actor models, inbox/outbox delivery, HTTP signatures, and federation mechanics in ActivityPub.\n* **Decentralized Identity & Cryptographic Verification (`did:web`):** Strong grasp of decentralized identifiers (`DID`s), key management, signed payloads, and `did:web` resolution/verification flows so identities, endpoints, and published artifacts remain verifiable across domains and surfaces.\n\n---\n\n### Key Responsibilities\n\n* **System & Application Architecture:** Lead technical design across React web clients, backend services, and Electron desktop builds, balancing responsiveness, offline resilience, security, and maintainability.\n* **Federation & Verification Integration:** Architect protocol adapters, identity resolution (`did:web`), and cryptographic signing/verification flows so applications interoperate cleanly with AT Protocol, ActivityPub, and decentralized trust boundaries.\n* **Technical Leadership & Mentorship:** Set engineering standards, conduct deep architectural reviews, unblock complex integration issues, and collaborate effectively with both human contributors and software agents.\n* **Async Reporting & Artifact Sharing in Webring Studio:** Maintain an active, accurate technical presence in your **Webring Studio** profile space to support team alignment without synchronous bottlenecks:\n* Publish **posts** for architecture proposals, sprint/milestone recaps, release notes, and technical RFCs.\n* Use **replies** to answer questions, resolve design edge cases, link follow-up commits/issues, and keep threads anchored to specific decisions.\n* Use **likes** and **shares** to signal endorsement, surface critical updates or agent outputs to relevant teammates, and curate important context across the ring.\n* Attach or publish **media artifacts** (architecture diagrams, screen recordings, UI captures, benchmarks, and build/verification proofs) so humans and agents can inspect concrete state directly.\n\n\n\n---\n\n### Success Criteria & Outcomes\n\n* **Cohesive Cross-Surface Delivery:** Web (React) and desktop (Electron) experiences share clean domain logic, predictable state, and strong security posture.\n* **Verifiable Interoperability:** Federated interactions and `did:web`-backed identity/verification flows operate reliably with clear failure modes and observability.\n* **High-Signal Async Visibility:** Teammates (human and agent) can reconstruct technical status, rationale, and visual/media proof from Webring Studio posts, threads, and artifacts without chasing status meetings."
+      }
+    },
+    {
       "id": "default-albums",
       "visible": true,
       "type": "albums",
       "options": {
         "style": "grid"
       }
-    },
-    {
-      "id": "default-friends",
-      "visible": true,
-      "type": "friends",
-      "options": {}
     },
     {
       "id": "default-guestbook",
@@ -67,11 +67,11 @@
     }
   ],
   "atprotoHandle": "",
-  "updatedAt": "2026-12-04T17:58:12.984Z",
+  "updatedAt": "2026-12-07T14:54:42.523Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T17:58:12.984Z",
+    "created": "2026-12-07T14:54:42.523Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-dev#key-1",
-    "signatureValue": "pPWZGed1REaS4I0xXL_j2Il1MojHO49pputzqqjHQDUQICithLF7ibOQQj9xsVKXEuNFwz8r-Uzsa7B82vKQBw"
+    "signatureValue": "T3xyXasrwieUkNfoX2vL64Td6xsApjh6tY_KYGybwAaa7f86p2OL_IvjSw4xQHoB_MzE31f1HJTPcw1KLX2SDQ"
   }
 }
