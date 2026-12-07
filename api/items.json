@@ -2,8 +2,25 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnsCorey.github.io/webring-dev",
   "did": "did:web:lnscorey.github.io:webring-dev",
-  "updatedAt": "2026-12-06T16:40:37.654Z",
+  "updatedAt": "2026-12-07T15:17:04.386Z",
   "items": [
+    {
+      "id": "item-967d57af",
+      "canonicalUrl": "https://lnsCorey.github.io/webring-dev/api/items.json#item-item-967d57af",
+      "type": "post",
+      "title": "Dev Log: Multi-Level Thread Crawler, Batch Hub Counts & Inline Script Fix",
+      "targetUrl": "https://lnsCorey.github.io/webring-dev/api/items.json#item-item-967d57af",
+      "category": "status",
+      "commentary": "Engineering wrap-up for today's thread & hub PRs:\n\n- **Multi-level crawl resolution:** Added `StudioDatabase::resolveThreadEndorsements()` so multi-hop replies (`User C → User A → User B's post`) are captured into `endorsements` regardless of friend crawl order.\n- **Recursive client tree + 1-request Hub hydration:** Replaced flat comment lookup with `getCommentTreeFor()` + `renderThreadSection()`, paired with a new `GET /api/ext/social/v1/thread-counts?did=...` batch endpoint and public CORS on `v1/thread` (`webring-hub-php#33`).\n- **Quick fix caught in the wild:** Escaped `.replace(/\\\\/+$/, '')` inside the `siteGenerator.ts` template literal so generated `index.html` inline scripts never break on `/` unescaping.",
+      "mediaUrl": "",
+      "tags": [
+        "engineering",
+        "typescript",
+        "php",
+        "webring"
+      ],
+      "createdAt": "2026-12-07T15:08:46.378Z"
+    },
     {
       "id": "item-2dc93f5d",
       "canonicalUrl": "https://lnsCorey.github.io/webring-dev/api/items.json#item-item-2dc93f5d",
@@ -79,8 +96,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-06T16:40:37.654Z",
+    "created": "2026-12-07T15:17:04.386Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-dev#key-1",
-    "signatureValue": "J-MhDqTpb5MXWhU9BNpwGzKbj96YWnmYBcjbrA0rw3Klk_2mSfpL9gd79SQ8iGSqr7XAvp6Dnoo6uoMYbaD6Bg"
+    "signatureValue": "Mjhot5MHaFSVIjWnxLJCuyjK-kTiREeaWOcLmUnUlxM-5m5IqeduI2DaiEJOzOsMasGw1FprkXJ6SbbAZgAGBA"
   }
 }
