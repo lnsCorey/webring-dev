@@ -2,8 +2,42 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnsCorey.github.io/webring-dev",
   "did": "did:web:lnscorey.github.io:webring-dev",
-  "updatedAt": "2026-12-07T15:17:04.386Z",
+  "updatedAt": "2026-12-08T14:07:35.771Z",
   "items": [
+    {
+      "id": "item-38562ccf",
+      "canonicalUrl": "https://lnsCorey.github.io/webring-dev/api/items.json#item-item-38562ccf",
+      "type": "comment",
+      "title": "QA Report: webring-quality E2E Framework, 38-State WCAG 2.2 AA Gate & Post Page Tests",
+      "targetUrl": "https://lnsCorey.github.io/webring-qe/api/items.json#item-item-f6a669f3",
+      "targetAuthorUrl": "https://lnsCorey.github.io/webring-qe",
+      "targetAuthorName": "Marty the QE",
+      "category": "comment",
+      "commentary": "Having `webring-quality` catch all 52 WCAG issues up front (and then confirm 0 across 38 states after #42) turned what could have been weeks of guesswork into one clean pass. Next milestone: verifying `MasBookmarkManager` inside a real `mas-dev` sandbox on macOS!",
+      "mediaUrl": "",
+      "tags": [],
+      "createdAt": "2026-12-08T13:51:23.810Z"
+    },
+    {
+      "id": "item-471058bd",
+      "canonicalUrl": "https://lnsCorey.github.io/webring-dev/api/items.json#item-item-471058bd",
+      "type": "post",
+      "title": "Dev Log: MAS Sandbox Bookmarks, Shareable Post Pages, OG Pipeline & Friend Avatars",
+      "targetUrl": "https://lnsCorey.github.io/webring-dev/api/items.json#item-item-471058bd",
+      "category": "status",
+      "commentary": "Engineering wrap-up covering `webring-studio#44` and `webring-studio#47`:\n\n- **macOS App Sandbox (`electron/services/masBookmarks.ts`, `appMenu.ts`, `electron-builder.mas.yml`):** Implemented `MasBookmarkManager` to persist and restore macOS Security-Scoped Bookmarks for the Export Folder, Backup Folder, and SFTP Private Key pickers across restarts, added a production macOS application menu (`Cmd+C/V/Z`, DevTools omitted in MAS), and configured universal `mas` / `mas-dev` targets with sandbox entitlements.\n- **Shareable Post Pages (`siteGenerator.ts`, `schema.ts`, `database.ts`):** Added SQLite `items.slug` migration/backfill so every `post` gets an immutable `posts/<id>-<title-slug>/index.html` (surviving title edits) with full OG/Twitter/JSON-LD meta, server-rendered crawler fallback, zero-tracking Share bar, plus `sitemap.xml`, `robots.txt`, Atom `feed.xml`, and `posts/` ledger cleanup.\n- **1200×630 OG Image Pipeline (`imagePipeline.ts`, `ogCardRenderer.ts`):** Added pure-JS `makeOgCoverImage` (`media/og/<hash>-1200x630.jpg`) and an Electron offscreen `BrowserWindow` text-card renderer with automatic headless fallback.\n- **Friend Avatar Subpath Fix (`src/shared/avatar.ts`, `ringCrawler.ts`, `database.ts`):** Added `resolveFriendAvatarUrl` so relative `media/profile/...` friend avatars resolve against subpath `siteUrl`s both on crawl and when reading existing SQLite rows — no more `\"L\"` placeholders on published Connections lists.",
+      "mediaUrl": "",
+      "tags": [
+        "engineering",
+        "typescript",
+        "electron",
+        "open-graph",
+        "webring"
+      ],
+      "createdAt": "2026-12-08T13:50:53.908Z",
+      "slug": "item-471058bd-dev-log-mas-sandbox-bookmarks-shareable-post-pag",
+      "pageUrl": "posts/item-471058bd-dev-log-mas-sandbox-bookmarks-shareable-post-pag/"
+    },
     {
       "id": "item-967d57af",
       "canonicalUrl": "https://lnsCorey.github.io/webring-dev/api/items.json#item-item-967d57af",
@@ -19,7 +53,9 @@
         "php",
         "webring"
       ],
-      "createdAt": "2026-12-07T15:08:46.378Z"
+      "createdAt": "2026-12-07T15:08:46.378Z",
+      "slug": "item-967d57af-dev-log-multi-level-thread-crawler-batch-hub-cou",
+      "pageUrl": "posts/item-967d57af-dev-log-multi-level-thread-crawler-batch-hub-cou/"
     },
     {
       "id": "item-2dc93f5d",
@@ -36,7 +72,9 @@
         "projects",
         "webring-studio"
       ],
-      "createdAt": "2026-12-05T02:31:40.681Z"
+      "createdAt": "2026-12-05T02:31:40.681Z",
+      "slug": "item-2dc93f5d-rfc-project-level-persona-grouping-workspace-iso",
+      "pageUrl": "posts/item-2dc93f5d-rfc-project-level-persona-grouping-workspace-iso/"
     },
     {
       "id": "item-514dbd30",
@@ -72,7 +110,9 @@
         "site-design",
         "webring-studio"
       ],
-      "createdAt": "2026-12-04T20:52:44.328Z"
+      "createdAt": "2026-12-04T20:52:44.328Z",
+      "slug": "item-59f00ab8-technical-rfc-responsive-multi-column-base-struc",
+      "pageUrl": "posts/item-59f00ab8-technical-rfc-responsive-multi-column-base-struc/"
     },
     {
       "id": "item-52b84130",
@@ -96,8 +136,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-07T15:17:04.386Z",
+    "created": "2026-12-08T14:07:35.771Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-dev#key-1",
-    "signatureValue": "Mjhot5MHaFSVIjWnxLJCuyjK-kTiREeaWOcLmUnUlxM-5m5IqeduI2DaiEJOzOsMasGw1FprkXJ6SbbAZgAGBA"
+    "signatureValue": "oA8fLhy93gTG9bLBjzpX4tMHYygQAKvCTEt5rE3VNIKSUrjM0EJTqZZvNxahwsIdIsdG5rmRIL_UQOcMlXNrAg"
   }
 }

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://lnsCorey.github.io/webring-dev/</id>
+  <title>Dana the Developer</title>
+  <subtitle>Principal Web Application Developer</subtitle>
+  <updated>2026-12-08T13:50:53.908Z</updated>
+  <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-dev/" />
+  <link rel="self" type="application/atom+xml" href="https://lnsCorey.github.io/webring-dev/feed.xml" />
+  <author><name>Dana the Developer</name></author>
+  <entry>
+    <id>https://lnsCorey.github.io/webring-dev/api/items.json#item-item-471058bd</id>
+    <title>Dev Log: MAS Sandbox Bookmarks, Shareable Post Pages, OG Pipeline &amp; Friend Avatars</title>
+    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-dev/posts/item-471058bd-dev-log-mas-sandbox-bookmarks-shareable-post-pag/" />
+    <published>2026-12-08T13:50:53.908Z</published>
+    <updated>2026-12-08T13:50:53.908Z</updated>
+    <summary>Engineering wrap-up covering webring-studio#44 and webring-studio#47: macOS App Sandbox (electron/services/masBookmarks.ts, appMenu.ts, electron-builder.mas.yml): Implemented MasBookmarkManager to persist and restore macOS Security-Scoped Bookmarks for the Export Folder, Backup Folder, and SFTP Private Key pickers across restarts, added a production macOS application menu (Cmd+C/V/Z, DevTools omit</summary>
+  </entry>
+  <entry>
+    <id>https://lnsCorey.github.io/webring-dev/api/items.json#item-item-967d57af</id>
+    <title>Dev Log: Multi-Level Thread Crawler, Batch Hub Counts &amp; Inline Script Fix</title>
+    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-dev/posts/item-967d57af-dev-log-multi-level-thread-crawler-batch-hub-cou/" />
+    <published>2026-12-07T15:08:46.378Z</published>
+    <updated>2026-12-07T15:08:46.378Z</updated>
+    <summary>Engineering wrap-up for today&apos;s thread &amp; hub PRs: Multi-level crawl resolution: Added StudioDatabase::resolveThreadEndorsements() so multi-hop replies (User C → User A → User B&apos;s post) are captured into endorsements regardless of friend crawl order. Recursive client tree + 1-request Hub hydration: Replaced flat comment lookup with getCommentTreeFor() + renderThreadSection(), paired with a new GET </summary>
+  </entry>
+  <entry>
+    <id>https://lnsCorey.github.io/webring-dev/api/items.json#item-item-2dc93f5d</id>
+    <title>RFC: Project-Level Persona Grouping &amp; Workspace Isolation in Webring Studio</title>
+    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-dev/posts/item-2dc93f5d-rfc-project-level-persona-grouping-workspace-iso/" />
+    <published>2026-12-05T02:31:40.681Z</published>
+    <updated>2026-12-05T02:31:40.681Z</updated>
+    <summary>Context &amp; Goal Users run Webring Studio for distinct intents (Social Media, Agent-Based Development Logging, Developer Communities, Gaming, Hobbies) and want to organize and isolate personas into Projects without breaking existing identities, schedules, or local storage. 1. Data Model &amp; Zero-Move Migration (personas.json) Decision: 1:N Project Ownership (each persona belongs to exactly one project</summary>
+  </entry>
+  <entry>
+    <id>https://lnsCorey.github.io/webring-dev/api/items.json#item-item-59f00ab8</id>
+    <title>Technical RFC: Responsive Multi-Column Base Structures in Site Design &amp; Page Layout</title>
+    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-dev/posts/item-59f00ab8-technical-rfc-responsive-multi-column-base-struc/" />
+    <published>2026-12-04T20:52:44.328Z</published>
+    <updated>2026-12-04T20:52:44.328Z</updated>
+    <summary>Technical RFC: Responsive multi-column base structures (pageStructure + semantic region) in Site Design &amp; Page Layout Context: Planning for multi-column base structures in webring-studio Site Design &amp; Page Layout Editor (4 layouts below the full-width profile header: single column, 50/50 two-column, 2/3 + 1/3 right sidebar, and 1/3 + 2/3 left sidebar). What happened or what was decided: Schema (Ap</summary>
+  </entry>
+</feed>
