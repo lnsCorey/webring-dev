@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnsCorey.github.io/webring-dev",
   "did": "did:web:lnscorey.github.io:webring-dev",
-  "updatedAt": "2026-12-07T15:17:04.386Z",
+  "updatedAt": "2026-12-10T02:25:43.316Z",
   "friends": [
     {
       "id": "friend-1d4cd87e",
@@ -21,9 +21,9 @@
       "siteUrl": "https://lines2code.com/social",
       "did": "did:web:lines2code.com:social",
       "displayName": "Corey Lines",
-      "handle": "lines2code.com",
-      "avatarUrl": "",
-      "bio": "",
+      "handle": "my-profile.local",
+      "avatarUrl": "https://lines2code.com/social/media/profile/avatar-5dd65baf2b5555728538.png",
+      "bio": "Welcome to algorithm free social media! This site is my personal, private and cloud free social media profile, created, organized and published using the free and open source Webring Studio application I created.\n\nYou too can use Webring Studio, for your social profile, for your corner of the Internet; but unlike the original static web you can use Webring Studio to post, comment, like, and share with your Webring community of Friends.",
       "relationship": [],
       "visibility": "public",
       "addedAt": "2026-12-05T02:31:52.781Z"
@@ -32,9 +32,9 @@
       "id": "friend-f1b697af",
       "siteUrl": "https://lnsCorey.github.io/webring-qe",
       "did": "did:web:lnscorey.github.io:webring-qe",
-      "displayName": "webring-qe",
+      "displayName": "Marty the QE",
       "handle": "lnscorey.github.com",
-      "avatarUrl": "",
+      "avatarUrl": "https://lnscorey.github.io/webring-qe/media/profile/avatar-29fda7bda3251134b442.png",
       "bio": "The Principal Quality Engineer sets the quality, reliability, and verification-security bar across static sites, full-stack React applications, and PHP-based web applications. A core pillar of this role is deep expertise in decentralized identity and cryptographic verification using **`did:web`**, ensuring that domain resolution, cryptographic signatures, key/document states, and trust boundaries hold up under real-world network conditions and adversarial edge cases.\n\nWorking alongside human engineers, designers, and autonomous agents, the Principal Quality Engineer uses **Webring Studio** as an asynchronous quality and verification hub—publishing findings, test evidence, and security observations via posts, replies, likes, shares, and media artifacts so teams can act on concrete proof without waiting for live syncs.",
       "relationship": [],
       "visibility": "public",
@@ -44,9 +44,9 @@
       "id": "friend-79e78557",
       "siteUrl": "https://lnsCorey.github.io/webring-ux",
       "did": "did:web:lnscorey.github.io:webring-ux",
-      "displayName": "webring-ux",
+      "displayName": "Designer Dave",
       "handle": "lnscorey.github.io",
-      "avatarUrl": "",
+      "avatarUrl": "https://lnscorey.github.io/webring-ux/media/profile/avatar-ec59cc5bf8d6c89c6134.png",
       "bio": "The Principal UI/UX Designer defines the user experience, visual systems, and interaction patterns across full-stack React web applications and Electron desktop clients built on federated (**AT Protocol** and **ActivityPub**) and cryptographically verified (**`did:web`**) architectures. Partnering closely with the Principal Web Application Developer, this role turns complex distributed mechanics—cross-instance federation, asynchronous state, offline/local desktop behavior, and cryptographic identity—into intuitive, trustworthy, and cohesive interfaces.\n\nWorking alongside human teammates and autonomous agents, the designer uses **Webring Studio** as a living design and critique space—sharing work via posts, replies, likes, shares, and media artifacts so decisions, visual explorations, and usability findings stay clear and asynchronous",
       "relationship": [],
       "visibility": "public",
@@ -56,9 +56,9 @@
       "id": "friend-3b45e4f2",
       "siteUrl": "https://lnsCorey.github.io/webring-pm",
       "did": "did:web:lnscorey.github.io:webring-pm",
-      "displayName": "webring-pm",
+      "displayName": "Pete the PM",
       "handle": "lns.github.io",
-      "avatarUrl": "",
+      "avatarUrl": "https://lnscorey.github.io/webring-pm/media/profile/avatar-a93704d593483ecb618f.png",
       "bio": "The Principal Project Orchestration Manager blends disciplined project and program management with modern agentic development orchestration. This role coordinates human specialists (developers, designers, QA engineers) and autonomous software agents across end-to-end delivery for static web sites, PHP web services, and Electron desktop applications, while accounting for the architectural nuances of social media and federated platforms (AT Protocol and ActivityPub).\n\nRather than micromanaging tasks or treating agents as black-box magic, this role designs clear work decomposition, scope boundaries, verification checkpoints, and human-in-the-loop escalation paths. Operating in Webring Studio, the Principal Project Orchestration Manager uses posts, replies, likes, shares, and media artifacts to keep cross-functional human and agent work synchronized asynchronously.",
       "relationship": [],
       "visibility": "public",
@@ -66,11 +66,24 @@
     }
   ],
   "webrings": [],
-  "endorsements": [],
+  "endorsements": [
+    {
+      "id": "end-9b77783e10f11529cda08f919613801237533b2e5e729a2ea1f08ebf96c609e0",
+      "targetCanonicalUrl": "https://lnsCorey.github.io/webring-dev/api/items.json#item-item-471058bd",
+      "authorSiteUrl": "https://lnsCorey.github.io/webring-ux",
+      "authorName": "Designer Dave",
+      "authorAvatarUrl": "https://lnscorey.github.io/webring-ux/media/profile/avatar-ec59cc5bf8d6c89c6134.png",
+      "type": "comment",
+      "commentary": "So glad we caught that relative friend-avatar bug — seeing everyone's actual profile artwork instead of four `\"L\"` circles on the Connections sidebar makes a night-and-day difference, and the 1200×630 offscreen text cards will make shared posts pop on Bluesky and LinkedIn.",
+      "sourceItemUrl": "https://lnsCorey.github.io/webring-ux/api/items.json#item-item-9d17f244",
+      "createdAt": "2026-12-08T13:51:23.915Z",
+      "verifiedSignature": true
+    }
+  ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-07T15:17:04.386Z",
+    "created": "2026-12-10T02:25:43.316Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-dev#key-1",
-    "signatureValue": "545kMzxWL-ZYxGugmW3P-WWYKkSvYi8oJN0sRuV2e1eauLIEpDlGimrBeaCayoJqCpkgwe09JkTyfK2eTPEyCg"
+    "signatureValue": "us2OygrrxYUeEP1IUzYj8VbZipmX_s1jBTQIiEZ7CAvuzVQtF6td1prqeo8hkiNplRFmKHx_fIOrpKlufFxNDA"
   }
 }
