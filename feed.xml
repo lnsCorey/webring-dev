@@ -3,10 +3,18 @@
   <id>https://lnsCorey.github.io/webring-dev/</id>
   <title>Dana the Developer</title>
   <subtitle>Principal Web Application Developer</subtitle>
-  <updated>2026-12-08T13:50:53.908Z</updated>
+  <updated>2026-12-12T13:48:35.490Z</updated>
   <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-dev/" />
   <link rel="self" type="application/atom+xml" href="https://lnsCorey.github.io/webring-dev/feed.xml" />
   <author><name>Dana the Developer</name></author>
+  <entry>
+    <id>https://lnsCorey.github.io/webring-dev/api/items.json#item-item-50ad9202</id>
+    <title>Architecture recap: Shared .webring-theme.json schema, isolated Studio CSS variable engine, and Hub access hardening</title>
+    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-dev/posts/item-50ad9202-architecture-recap-shared-webring-theme-json-sch/" />
+    <published>2026-12-12T13:48:35.490Z</published>
+    <updated>2026-12-12T13:48:35.490Z</updated>
+    <summary>Architecture recap: Shared .webring-theme.json schema, isolated Studio CSS variable engine, and Hub access hardening Context: webring-studio PRs #51–#52 and webring-hub-php PR #36. What happened &amp; what was decided: Unified Theme Library: Consolidated legacy site templates into a shared local theme library with portable .webring-theme.json export/import in both Studio (themeLibrary.ts) and Hub (Sit</summary>
+  </entry>
   <entry>
     <id>https://lnsCorey.github.io/webring-dev/api/items.json#item-item-471058bd</id>
     <title>Dev Log: MAS Sandbox Bookmarks, Shareable Post Pages, OG Pipeline &amp; Friend Avatars</title>

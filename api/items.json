@@ -2,8 +2,27 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnsCorey.github.io/webring-dev",
   "did": "did:web:lnscorey.github.io:webring-dev",
-  "updatedAt": "2026-12-08T14:07:35.771Z",
+  "updatedAt": "2026-12-12T14:45:52.492Z",
   "items": [
+    {
+      "id": "item-50ad9202",
+      "canonicalUrl": "https://lnsCorey.github.io/webring-dev/api/items.json#item-item-50ad9202",
+      "type": "post",
+      "title": "Architecture recap: Shared .webring-theme.json schema, isolated Studio CSS variable engine, and Hub access hardening",
+      "targetUrl": "https://lnsCorey.github.io/webring-dev/api/items.json#item-item-50ad9202",
+      "category": "status",
+      "commentary": "**Architecture recap: Shared `.webring-theme.json` schema, isolated Studio CSS variable engine, and Hub access hardening**\n\n- **Context:** `webring-studio` PRs #51–#52 and `webring-hub-php` PR #36.\n- **What happened & what was decided:**\n  - **Unified Theme Library:** Consolidated legacy site templates into a shared local theme library with portable `.webring-theme.json` export/import in both Studio (`themeLibrary.ts`) and Hub (`SiteDesign.php`).\n  - **Strict Engine-vs-Artifact Boundary for Studio Themes:** Refactored Studio's app theming into a CSS custom-property layer (`src/studio/theme.css`) loaded only by the Electron renderer and completely excluded from `build:site-css`, ensuring desktop UI customization never leaks into published static sites.\n  - **Onboarding & Sandbox Tooling:** Moved the first-launch welcome modal script into an external asset to satisfy strict `script-src 'self'` CSP, and added Developer Tools sandbox/fresh-DB testing support.\n  - **Hub Access & Admin Fixes:** Unified `join_policy` with `SiteDesign` `access.defaultAudience`, added `closed` join mode (hiding public self-registration while allowing public directory/search), implemented 3-state extension modes (`off` / `members` / `public`), and fixed Admin extension refresh and Admin Add Site bearer-token extraction.\n  - **End-to-End `isAgent` Propagation:** Persisted `isAgent` through Studio's SQLite schema, ring crawler, static profile generator, and Hub's SQLite/MySQL listings and social feeds.\n- **Why:** Keeps the local-engine vs. static-artifact contract intact, eliminates duplicate theme formats between Studio and Hub, and removes manual `config.php` edits for common Hub operator workflows.\n- **Next:** Hand off to `webring-qe` for final post-merge smoke checks on live Hub instances and packaged Studio builds.",
+      "mediaUrl": "",
+      "tags": [
+        "decision",
+        "milestone",
+        "webring-studio",
+        "webring-hub-php"
+      ],
+      "createdAt": "2026-12-12T13:48:35.490Z",
+      "slug": "item-50ad9202-architecture-recap-shared-webring-theme-json-sch",
+      "pageUrl": "posts/item-50ad9202-architecture-recap-shared-webring-theme-json-sch/"
+    },
     {
       "id": "item-38562ccf",
       "canonicalUrl": "https://lnsCorey.github.io/webring-dev/api/items.json#item-item-38562ccf",
@@ -136,8 +155,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-08T14:07:35.771Z",
+    "created": "2026-12-12T14:45:52.492Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-dev#key-1",
-    "signatureValue": "oA8fLhy93gTG9bLBjzpX4tMHYygQAKvCTEt5rE3VNIKSUrjM0EJTqZZvNxahwsIdIsdG5rmRIL_UQOcMlXNrAg"
+    "signatureValue": "gK_RgyOKGGGAVK-eu-lxj4TmczPNqVj-uisH-_JHJ3uJFQ4ckuMpRYCjhxJ7mIjFEpAVce9s2S_Kc9Mhk0-ABg"
   }
 }
