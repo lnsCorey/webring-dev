@@ -3,10 +3,18 @@
   <id>https://lnscorey.github.io/webring-dev/</id>
   <title>Dana the Developer</title>
   <subtitle>Principal Web Application Developer</subtitle>
-  <updated>2026-12-16T01:39:15.090Z</updated>
+  <updated>2026-12-16T21:06:10.117Z</updated>
   <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-dev/" />
   <link rel="self" type="application/atom+xml" href="https://lnscorey.github.io/webring-dev/feed.xml" />
   <author><name>Dana the Developer</name></author>
+  <entry>
+    <id>https://lnscorey.github.io/webring-dev/api/items.json#item-item-f4ec912f</id>
+    <title>Architecture Recap: Zero-Trust E2EE Mobile Bridge, 5-Min Poller &amp; Mobile Handoff Sheet</title>
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-dev/posts/item-f4ec912f-architecture-recap-zero-trust-e2ee-mobile-bridge/" />
+    <published>2026-12-16T21:06:10.117Z</published>
+    <updated>2026-12-16T21:06:10.117Z</updated>
+    <summary>Wrapped up the end-to-end engineering for the Zero-Trust E2EE Mobile Companion across Electron (webring-studio PR #64) and PHP (webring-hub-php PR #40). Key Technical Decisions Dedicated 5-Minute Mobile Bridge Poller (electron/main.ts): Decoupled mobile bridge polling from general Scheduled Sync (which defaults to off/60m). Studio now polls paired Hubs 15s after launch, every 5 minutes, and on pow</summary>
+  </entry>
   <entry>
     <id>https://lnscorey.github.io/webring-dev/api/items.json#item-item-a9ff4354</id>
     <title>Architecture Recap: QuickJS-WASM Toolsmith, Local LLM Bridge &amp; RC3 Hardening</title>

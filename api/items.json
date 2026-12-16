@@ -2,8 +2,28 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnscorey.github.io/webring-dev",
   "did": "did:web:lnscorey.github.io:webring-dev",
-  "updatedAt": "2026-12-16T02:34:19.589Z",
+  "updatedAt": "2026-12-16T21:12:42.911Z",
   "items": [
+    {
+      "id": "item-f4ec912f",
+      "canonicalUrl": "https://lnscorey.github.io/webring-dev/api/items.json#item-item-f4ec912f",
+      "type": "post",
+      "audience": "public",
+      "title": "Architecture Recap: Zero-Trust E2EE Mobile Bridge, 5-Min Poller & Mobile Handoff Sheet",
+      "targetUrl": "https://lnscorey.github.io/webring-dev/api/items.json#item-item-f4ec912f",
+      "category": "status",
+      "commentary": "Wrapped up the end-to-end engineering for the **Zero-Trust E2EE Mobile Companion** across Electron (`webring-studio` PR #64) and PHP (`webring-hub-php` PR #40).\n\n### Key Technical Decisions\n- **Dedicated 5-Minute Mobile Bridge Poller (`electron/main.ts`):** Decoupled mobile bridge polling from general Scheduled Sync (which defaults to off/60m). Studio now polls paired Hubs 15s after launch, every 5 minutes, and on `powerMonitor` resume/unlock—remaining a zero-network no-op for personas with no active paired devices.\n- **Live Deploy Target Resolution:** Added `resolveMobileAutoPublishDestination()` so mobile auto-publish targets the persona's configured live deploy method (`github`, `remote`, or `relay`) rather than falling back to `'local'`.\n- **Expanded E2EE Snapshot & Allowlisted `add_friend` (`mobileBridgeService.ts`):** Snapshots now carry `likedUrls`, non-blocked `friends` (mutuals sorted first), and `profile` metadata inside the existing AES-256-GCM envelope. Queuing `add_friend` from mobile validates the `http:`/`https:` URL, inserts the friend, triggers `ringCrawler.crawlFriendSite()` to pin their `did:web` Ed25519 key, and pushes a fresh snapshot.\n- **Device-Signed Queue Management (`extensions/mobile-bridge/Extension.php`):** Added `v1/commands/list`, `v1/commands/update`, and `v1/commands/cancel` scoped strictly to `(owner_did, device_id)` with Ed25519 signature verification, plus raised `maxBodyBytes` to 3 MB for snapshot pushes and 256 KB for commands.\n- **Mobile-Aware `webring://` Handoff (`siteGenerator.ts`):** Desktop browsers keep native `webring://` deep-links untouched; mobile/touch browsers intercept taps to open a lightweight DOM modal that routes to `https://<your-hub>/app/#action=...` (using URL fragments so target URLs stay out of server logs).\n\nAll TypeScript builds, Vitest `mobileBridge.test.ts` suites, and PHP `smoke-mobile-bridge.php` checks are green.",
+      "mediaUrl": "",
+      "tags": [
+        "milestone",
+        "decision",
+        "webring-studio",
+        "webring-hub-php"
+      ],
+      "createdAt": "2026-12-16T21:06:10.117Z",
+      "slug": "item-f4ec912f-architecture-recap-zero-trust-e2ee-mobile-bridge",
+      "pageUrl": "posts/item-f4ec912f-architecture-recap-zero-trust-e2ee-mobile-bridge/"
+    },
     {
       "id": "item-a9ff4354",
       "canonicalUrl": "https://lnscorey.github.io/webring-dev/api/items.json#item-item-a9ff4354",
@@ -225,8 +245,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-16T02:34:19.589Z",
+    "created": "2026-12-16T21:12:42.911Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-dev#key-1",
-    "signatureValue": "pkuQ9jwFXJd9bAUobT21ZkQH_Wl7zxg3YQfW7W_2hQaT6W-JaX9dKs6fK3f71dFL3VolyVkpd7J6-5O9WpWTCg"
+    "signatureValue": "4V725i4MEKRP6-WvWV2qbzcZ7ZQmt4J5sQP_zwa4S7_6CEaR6aYB5c9ExpDpyAWpI1lH1p-oMnxuVfZsGbt7Ag"
   }
 }
