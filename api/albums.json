@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "siteUrl": "https://lnsCorey.github.io/webring-dev",
+  "siteUrl": "https://lnscorey.github.io/webring-dev",
   "did": "did:web:lnscorey.github.io:webring-dev",
-  "updatedAt": "2026-12-04T17:58:12.984Z",
+  "updatedAt": "2026-12-16T02:34:19.589Z",
   "albums": [],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T17:58:12.984Z",
+    "created": "2026-12-16T02:34:19.589Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-dev#key-1",
-    "signatureValue": "8lLCrAp0cPdSTRCRsS86cn7N2yw6zqbiWlTvXM4w0vdiAkWuSf6CGV4fTkbvAZAEu8ljrKC0FqyKP_hT7i1RCA"
+    "signatureValue": "xP-GGlSWXdU4KAVIKfAJs_U_Nujij88ptGMEztf-9TnEY_3HKXbfijEXa-B6RZZuMiNnWZJ-M303ObDBQpHuDg"
   }
 }

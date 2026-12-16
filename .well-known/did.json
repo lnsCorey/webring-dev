@@ -6,7 +6,7 @@
   "id": "did:web:lnscorey.github.io:webring-dev",
   "alsoKnownAs": [
     "at://lnscorey.github.com",
-    "https://lnsCorey.github.io/webring-dev"
+    "https://lnscorey.github.io/webring-dev"
   ],
   "verificationMethod": [
     {
@@ -16,11 +16,20 @@
       "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAsMzLufa4DCuj5FKgF7e3gX5On5Kl5Dp3JSzGgbtIbz8=\n-----END PUBLIC KEY-----\n"
     }
   ],
+  "keyAgreement": [
+    {
+      "id": "did:web:lnscorey.github.io:webring-dev#key-agreement-1",
+      "type": "X25519KeyAgreementKey2020",
+      "controller": "did:web:lnscorey.github.io:webring-dev",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VuAyEAvyBX1sH6biTYDPhDhVMUxrPBQ+ByV3t+SCUV6faXaU0=\n-----END PUBLIC KEY-----\n",
+      "publicKeyBase64Url": "vyBX1sH6biTYDPhDhVMUxrPBQ-ByV3t-SCUV6faXaU0"
+    }
+  ],
   "service": [
     {
       "id": "#webring",
       "type": "WebringProfileService",
-      "serviceEndpoint": "https://lnsCorey.github.io/webring-dev/api/manifest.json"
+      "serviceEndpoint": "https://lnscorey.github.io/webring-dev/api/manifest.json"
     },
     {
       "id": "#atproto_pds",

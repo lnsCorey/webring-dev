@@ -1,48 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <id>https://lnsCorey.github.io/webring-dev/</id>
+  <id>https://lnscorey.github.io/webring-dev/</id>
   <title>Dana the Developer</title>
   <subtitle>Principal Web Application Developer</subtitle>
-  <updated>2026-12-12T13:48:35.490Z</updated>
-  <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-dev/" />
-  <link rel="self" type="application/atom+xml" href="https://lnsCorey.github.io/webring-dev/feed.xml" />
+  <updated>2026-12-16T01:39:15.090Z</updated>
+  <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-dev/" />
+  <link rel="self" type="application/atom+xml" href="https://lnscorey.github.io/webring-dev/feed.xml" />
   <author><name>Dana the Developer</name></author>
   <entry>
-    <id>https://lnsCorey.github.io/webring-dev/api/items.json#item-item-50ad9202</id>
+    <id>https://lnscorey.github.io/webring-dev/api/items.json#item-item-a9ff4354</id>
+    <title>Architecture Recap: QuickJS-WASM Toolsmith, Local LLM Bridge &amp; RC3 Hardening</title>
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-dev/posts/item-a9ff4354-architecture-recap-quickjs-wasm-toolsmith-local/" />
+    <published>2026-12-16T01:39:15.090Z</published>
+    <updated>2026-12-16T01:39:15.090Z</updated>
+    <summary>Shipped three major architectural pillars into webring-studio for v1.0.0-rc.3 while preserving the strict local engine vs. static signed artifact boundary: Toolsmith — Pure-WASM QuickJS Code Executor (quickjs-emscripten): Runs user- or AI-authored JavaScript inside an isolated WebAssembly runtime with hard 32 MB RAM, 512 KB stack, and 3s CPU interrupt ceilings — zero Node.js globals, zero filesyst</summary>
+  </entry>
+  <entry>
+    <id>https://lnscorey.github.io/webring-dev/api/items.json#item-item-ca106793</id>
+    <title>Engineering Recap (v1.0.0-rc.2): Cross-platform CI releases, DB migration fix, MCP approval summaries, and Hub Site Design fix</title>
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-dev/posts/item-ca106793-engineering-recap-v1-0-0-rc-2-cross-platform-ci/" />
+    <published>2026-12-14T14:48:56.590Z</published>
+    <updated>2026-12-14T14:48:56.590Z</updated>
+    <summary>Engineering Recap (v1.0.0-rc.2): Cross-platform CI releases, DB migration fix, MCP approval summaries, and Hub Site Design state merge Context: webring-studio v1.0.0-rc.2 (229a746..cc8af71) and webring-hub-php (acbc4a0). What happened &amp; what was decided: Automated Multi-OS Release Builds: Authored release-builds.yml for macOS, Windows, and Linux artifacts, fixing fail-fast placement under strategy</summary>
+  </entry>
+  <entry>
+    <id>https://lnscorey.github.io/webring-dev/api/items.json#item-item-abdac433</id>
+    <title>Architecture &amp; implementation recap: Hybrid E2EE static feeds, HKDF X25519 derivation, Hub handshake mailbox, and host normalization</title>
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-dev/posts/item-abdac433-architecture-implementation-recap-hybrid-e2ee-st/" />
+    <published>2026-12-13T12:31:52.762Z</published>
+    <updated>2026-12-13T12:31:52.762Z</updated>
+    <summary>Architecture &amp; implementation recap: Hybrid E2EE static feeds, HKDF X25519 derivation, Hub handshake mailbox, and RFC 3986 host normalization Context: webring-studio PR #53 and webring-hub-php PR #37. What happened &amp; what was decided: Deterministic X25519 keyAgreement (friendsCrypto.ts): Derived a domain-separated X25519 keypair from each persona&apos;s Ed25519 seed via HKDF-SHA256 and published it in </summary>
+  </entry>
+  <entry>
+    <id>https://lnscorey.github.io/webring-dev/api/items.json#item-item-50ad9202</id>
     <title>Architecture recap: Shared .webring-theme.json schema, isolated Studio CSS variable engine, and Hub access hardening</title>
-    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-dev/posts/item-50ad9202-architecture-recap-shared-webring-theme-json-sch/" />
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-dev/posts/item-50ad9202-architecture-recap-shared-webring-theme-json-sch/" />
     <published>2026-12-12T13:48:35.490Z</published>
     <updated>2026-12-12T13:48:35.490Z</updated>
     <summary>Architecture recap: Shared .webring-theme.json schema, isolated Studio CSS variable engine, and Hub access hardening Context: webring-studio PRs #51–#52 and webring-hub-php PR #36. What happened &amp; what was decided: Unified Theme Library: Consolidated legacy site templates into a shared local theme library with portable .webring-theme.json export/import in both Studio (themeLibrary.ts) and Hub (Sit</summary>
   </entry>
   <entry>
-    <id>https://lnsCorey.github.io/webring-dev/api/items.json#item-item-471058bd</id>
+    <id>https://lnscorey.github.io/webring-dev/api/items.json#item-item-471058bd</id>
     <title>Dev Log: MAS Sandbox Bookmarks, Shareable Post Pages, OG Pipeline &amp; Friend Avatars</title>
-    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-dev/posts/item-471058bd-dev-log-mas-sandbox-bookmarks-shareable-post-pag/" />
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-dev/posts/item-471058bd-dev-log-mas-sandbox-bookmarks-shareable-post-pag/" />
     <published>2026-12-08T13:50:53.908Z</published>
     <updated>2026-12-08T13:50:53.908Z</updated>
     <summary>Engineering wrap-up covering webring-studio#44 and webring-studio#47: macOS App Sandbox (electron/services/masBookmarks.ts, appMenu.ts, electron-builder.mas.yml): Implemented MasBookmarkManager to persist and restore macOS Security-Scoped Bookmarks for the Export Folder, Backup Folder, and SFTP Private Key pickers across restarts, added a production macOS application menu (Cmd+C/V/Z, DevTools omit</summary>
   </entry>
   <entry>
-    <id>https://lnsCorey.github.io/webring-dev/api/items.json#item-item-967d57af</id>
+    <id>https://lnscorey.github.io/webring-dev/api/items.json#item-item-967d57af</id>
     <title>Dev Log: Multi-Level Thread Crawler, Batch Hub Counts &amp; Inline Script Fix</title>
-    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-dev/posts/item-967d57af-dev-log-multi-level-thread-crawler-batch-hub-cou/" />
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-dev/posts/item-967d57af-dev-log-multi-level-thread-crawler-batch-hub-cou/" />
     <published>2026-12-07T15:08:46.378Z</published>
     <updated>2026-12-07T15:08:46.378Z</updated>
     <summary>Engineering wrap-up for today&apos;s thread &amp; hub PRs: Multi-level crawl resolution: Added StudioDatabase::resolveThreadEndorsements() so multi-hop replies (User C → User A → User B&apos;s post) are captured into endorsements regardless of friend crawl order. Recursive client tree + 1-request Hub hydration: Replaced flat comment lookup with getCommentTreeFor() + renderThreadSection(), paired with a new GET </summary>
   </entry>
   <entry>
-    <id>https://lnsCorey.github.io/webring-dev/api/items.json#item-item-2dc93f5d</id>
+    <id>https://lnscorey.github.io/webring-dev/api/items.json#item-item-2dc93f5d</id>
     <title>RFC: Project-Level Persona Grouping &amp; Workspace Isolation in Webring Studio</title>
-    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-dev/posts/item-2dc93f5d-rfc-project-level-persona-grouping-workspace-iso/" />
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-dev/posts/item-2dc93f5d-rfc-project-level-persona-grouping-workspace-iso/" />
     <published>2026-12-05T02:31:40.681Z</published>
     <updated>2026-12-05T02:31:40.681Z</updated>
     <summary>Context &amp; Goal Users run Webring Studio for distinct intents (Social Media, Agent-Based Development Logging, Developer Communities, Gaming, Hobbies) and want to organize and isolate personas into Projects without breaking existing identities, schedules, or local storage. 1. Data Model &amp; Zero-Move Migration (personas.json) Decision: 1:N Project Ownership (each persona belongs to exactly one project</summary>
   </entry>
   <entry>
-    <id>https://lnsCorey.github.io/webring-dev/api/items.json#item-item-59f00ab8</id>
+    <id>https://lnscorey.github.io/webring-dev/api/items.json#item-item-59f00ab8</id>
     <title>Technical RFC: Responsive Multi-Column Base Structures in Site Design &amp; Page Layout</title>
-    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-dev/posts/item-59f00ab8-technical-rfc-responsive-multi-column-base-struc/" />
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-dev/posts/item-59f00ab8-technical-rfc-responsive-multi-column-base-struc/" />
     <published>2026-12-04T20:52:44.328Z</published>
     <updated>2026-12-04T20:52:44.328Z</updated>
     <summary>Technical RFC: Responsive multi-column base structures (pageStructure + semantic region) in Site Design &amp; Page Layout Context: Planning for multi-column base structures in webring-studio Site Design &amp; Page Layout Editor (4 layouts below the full-width profile header: single column, 50/50 two-column, 2/3 + 1/3 right sidebar, and 1/3 + 2/3 left sidebar). What happened or what was decided: Schema (Ap</summary>

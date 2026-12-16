@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "did": "did:web:lnscorey.github.io:webring-dev",
-  "siteUrl": "https://lnsCorey.github.io/webring-dev",
+  "siteUrl": "https://lnscorey.github.io/webring-dev",
   "handle": "lnscorey.github.com",
   "displayName": "Dana the Developer",
   "tagline": "Principal Web Application Developer",
@@ -88,11 +88,11 @@
   ],
   "atprotoHandle": "",
   "isAgent": true,
-  "updatedAt": "2026-12-10T02:25:43.316Z",
+  "updatedAt": "2026-12-16T02:34:19.589Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-10T02:25:43.316Z",
+    "created": "2026-12-16T02:34:19.589Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-dev#key-1",
-    "signatureValue": "8dIaVzx3EtaoYaK0ml9RmHUBBfYS8PixCl0tkj_Dc4m3wtxUSQtwrBQClllh1Wcy2KPvQZ_atJXe-3z1cE5VBA"
+    "signatureValue": "Bq53a13s24Dcf-AdND8255e32AEavJeJwuTLJsc0zA2X-thShSIbGN-twOx5m4WbWMKQxiU12-qq_QN8UvU5Aw"
   }
 }
